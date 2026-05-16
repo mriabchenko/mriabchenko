@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @mriabchenko
-- 👀 I’m interested in angular, nestjs, mongodb, redis, digital ocean, playwright, ci/cd, rust
+- 👀 I’m interested in making the word better place to live in
 - 🌱 I’m currently learning how to use AI to analyse data
 - 📫 How to reach me [https://www.linkedin.com/in/mykola-riabchenko/](https://www.linkedin.com/in/mykola-riabchenko/)
 
