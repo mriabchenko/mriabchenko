@@ -1,9 +1,25 @@
-- 👋 Hi, I’m @mriabchenko
-- 👀 I’m interested in making the word better place to live in
-- 🌱 I’m currently learning how to use AI to analyse data
-- 📫 How to reach me [https://www.linkedin.com/in/mykola-riabchenko/](https://www.linkedin.com/in/mykola-riabchenko/)
+# Mykola Riabchenko
 
-<!---
-mriabchenko/mriabchenko is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Senior Full-stack Product Engineer** · Albufeira, Portugal · fully remote
+
+Senior product engineer with 10+ years in TypeScript product engineering. I take a product from the first conversation with the customer to production and keep running it: product decisions, backend and data, AI features, the frontend, infrastructure, and the end-to-end tests that keep it all working.
+
+## Products I build and run
+
+- [Monolytics](https://monolytics.app/) - AI-assisted session replay and product analytics
+- [TortoLingua](https://tortolingua.com/) - adaptive language-learning app on web, iOS, and Android
+- [Troyan Studio](https://troyan.studio/) - management platform for a combat sports studio in Krakow
+- [SchedEasy](https://sched-easy.com/) - staff scheduling for restaurants and cafes
+
+## How I work
+
+I work AI-native: coding agents write the code. I own the product decisions, the architecture, and the proof that it works - every change passes end-to-end tests and a staging release before production.
+
+## Stack
+
+TypeScript, Node.js, NestJS, Angular, Ionic/Capacitor, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP, Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
+
+## Contact
+
+- Website: [mriabchenko.com](https://mriabchenko.com/)
+- LinkedIn: [mykola-riabchenko](https://www.linkedin.com/in/mykola-riabchenko/)
