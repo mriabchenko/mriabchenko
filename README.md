@@ -1,13 +1,18 @@
 # Mykola Riabchenko
 
-**Senior Full-stack Product Engineer** · Albufeira, Portugal · fully remote
+**Senior Full-stack Product Engineer** · Albufeira, Portugal · fully remote · available full-time
 
 Senior product engineer with 10+ years in TypeScript product engineering. I take a product from the first conversation with the customer to production and keep running it: product decisions, backend and data, AI features, the frontend, infrastructure, and the end-to-end tests that keep it all working.
 
-## Products I build and run
+## Products I built
 
-- [Monolytics](https://monolytics.app/) - AI-assisted session replay and product analytics
-- [TortoLingua](https://tortolingua.com/) - adaptive language-learning app on web, iOS, and Android
+My own products:
+
+- [Monolytics](https://monolytics.app/) - AI-assisted session replay and product analytics (co-founder, since 2021)
+- [TortoLingua](https://tortolingua.com/) - adaptive language-learning app on web, iOS, and Android (founder, since 2026)
+
+Client products, as the sole engineer on a contract in 2026:
+
 - [Troyan Studio](https://troyan.studio/) - management platform for a combat sports studio in Krakow
 - [SchedEasy](https://sched-easy.com/) - staff scheduling for restaurants and cafes
 
