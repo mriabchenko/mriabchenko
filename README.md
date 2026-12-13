@@ -17,7 +17,7 @@ I work AI-native: coding agents write the code. I own the product decisions, the
 
 ## Stack
 
-TypeScript, Node.js, NestJS, Angular, Ionic/Capacitor, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP, Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
+TypeScript, Node.js, NestJS, React, Angular, Ionic/Capacitor, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP, Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
 
 ## Contact
 
