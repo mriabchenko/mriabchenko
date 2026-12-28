@@ -8,7 +8,7 @@ Senior product engineer with 10+ years in TypeScript product engineering. I take
 
 My own products:
 
-- [Monolytics](https://monolytics.app/) - AI-assisted session replay and product analytics (co-founder, since 2021)
+- [Monolytics](https://monolytics.app/) - AI-assisted session replay and product analytics, with a public MCP server for Claude, Claude Code, and Gemini CLI (co-founder, since 2021)
 - [TortoLingua](https://tortolingua.com/) - adaptive language-learning app on web, iOS, and Android (founder, since 2026)
 
 Client products, as the sole engineer on a contract in 2026:
@@ -22,7 +22,7 @@ I have worked spec-driven with coding agents for 1+ year: features start as writ
 
 ## Stack
 
-TypeScript, Node.js, NestJS, React, Angular, Ionic/Capacitor, PostgreSQL, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP, Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
+TypeScript, Node.js, NestJS, React, Angular, Ionic/Capacitor, PostgreSQL, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP servers (public, OAuth), Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
 
 ## Contact
 
