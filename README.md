@@ -18,11 +18,11 @@ Client products, as the sole engineer on a contract in 2026:
 
 ## How I work
 
-I work AI-native: coding agents write the code. I own the product decisions, the architecture, and the proof that it works - every change passes end-to-end tests and a staging release before production.
+I have worked spec-driven with coding agents for 1+ year: features start as written specifications, and the agents write the code. I own the product decisions, the architecture, and the proof that it works - every change passes end-to-end tests and a staging release before production.
 
 ## Stack
 
-TypeScript, Node.js, NestJS, React, Angular, Ionic/Capacitor, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP, Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
+TypeScript, Node.js, NestJS, React, Angular, Ionic/Capacitor, PostgreSQL, MongoDB, Redis, OpenSearch, Rust/Axum, LLM APIs, MCP, Docker, Terraform, Cloudflare, GitHub Actions, Grafana/Prometheus, Playwright.
 
 ## Contact
 
